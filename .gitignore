@@ -1,0 +1,46 @@
+# .gitignore for Python projects
+# === Python / Selenium ===
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# Logs
+*.log
+
+# Pytest cache & reports
+.pytest_cache/
+.cache/
+htmlcov/
+coverage.xml
+
+# === OS / IDE ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains / PyCharm
+.idea/
+*.iml
